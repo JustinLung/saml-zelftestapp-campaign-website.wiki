@@ -1,5 +1,3 @@
-#Home
-
 🤖 Welkom bij de saml-zelftestapp-campaign-website wiki!
 
 🧭 Navigeer door deze wiki heen.
