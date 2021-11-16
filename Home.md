@@ -2,7 +2,7 @@
 
 🧭 Navigeer door deze wiki heen.
 - [👀 Analyse](https://github.com/JustinLung/saml-zelftestapp-campaign-website/wiki/%F0%9F%91%80-Analyse)
-- [🎨 Ontwerp]()
+- [🎨 Ontwerp](https://github.com/JustinLung/saml-zelftestapp-campaign-website/wiki/%F0%9F%96%8C%EF%B8%8F-Ontwerp)
 - [🔨 Bouwen]()
 - [✨ Testen]()
 
