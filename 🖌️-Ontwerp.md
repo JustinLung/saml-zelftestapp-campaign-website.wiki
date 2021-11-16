@@ -9,3 +9,4 @@
 ![content-section figma](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/content-design.png)
 
 ### 🚩 Feedback
+Tijdens de ontwerpfase, hebben wij ook wat feedback ontvangen voor ons design. De feedback hebben wij verwerkt in onze nieuwe itteratie.
