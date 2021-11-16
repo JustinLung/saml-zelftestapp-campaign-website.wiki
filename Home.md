@@ -9,6 +9,6 @@
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/JustinLung/saml-zelftestapp-campaign-website)
 - [🛑 Issues](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues)
-- [🚧 Github Projects]()
+- [🚧 Github Projects](https://github.com/JustinLung/saml-zelftestapp-campaign-website/projects/1)
 
 
