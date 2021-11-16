@@ -2,11 +2,8 @@ Team: Daphne Zwuup, Finn van Bekkum, Armando Jubitana,
 Justin Lung, Matthijs Blauw
 
 Datum: 15 november 2021
-
 Project: SAML Zelftest App Campagne
-
 Opdrachtgever: Eric Mintjes
-
 Versie: 1
 
 ## Contactgegevens
