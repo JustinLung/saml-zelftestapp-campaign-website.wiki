@@ -1,4 +1,4 @@
-
+**Voordat we waren begonnen met bouwen, hebben wij met z'n drieeën de taken verdeeld. Wij hebben met behulp van Github Projects, een backlog opgesteld waarbij we een aantal user stories hebben opgeschreven voor de developer en de gebruiker van de website. Verder hebben wij ook een aantal requirements opgesteld om de user stories concreet mogelijk op te stellen.**
 
 ## 🐟 Finn Taken:
 
