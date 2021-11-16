@@ -4,3 +4,6 @@
 
 ## 🎭 Figma Design
 ![hero-section figma](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/hero-section.png)
+
+### Content Design
+
