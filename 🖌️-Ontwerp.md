@@ -27,4 +27,18 @@ Aangezien het erg belangrijk is om een style tile te maken, hebben wij deze styl
 ![content-section figma](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/content-design.png)
 
 ### 🚩 Feedback
-Tijdens de ontwerpfase, hebben wij ook wat feedback ontvangen voor ons design. De feedback hebben wij verwerkt in onze nieuwe itteratie.
+Tijdens de ontwerpfase, hebben wij ook wat feedback ontvangen voor ons design. Hieronder is de lijst van feedback:
+
+**Kleur:**
+- Denk aan secondary kleuren die goed met blauw samen gaan en wat voor eigenschappen die hebben. 
+- Let verder op dat de onderscheid tussen de verschillende gradaties blauw groot genoeg moet zijn voor iets oudere mensen of slechtzienden.
+
+**Buttons:**
+- Er wordt geen gebruik gemaakt van een primary call to action op de mockups?
+- Zou wel handig zijn als er een pakkende zin staat bovenaan en daarnaast een call-to-action knop.
+- Let ook op dat je radius van de knoppen consistent houdt met de vlakken waar content in komen (oogt netter).
+
+**Mockups:**
+- Het lijkt nu een soort van reclame page die mensen iets probeert te verkopen. Misschien proberen te kijken of we er een pagina van kunnen maken die de applicatie samenvat? Wat de app precies doet als center van de content. 
+
+De feedback hebben wij verwerkt in onze nieuwe itteratie.
