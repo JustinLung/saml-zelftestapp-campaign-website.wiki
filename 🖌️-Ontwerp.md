@@ -1,7 +1,10 @@
-**Tijdensjustin twerpfase, hebben wij een aantal schetsen gemaakt met behulp van pen, papier en Figma. Hierbij hebben wij de styleguide gevolgd die SAML heeft opgeleverd.**
+**Tijdens de ontwerpfase, hebben wij een aantal schetsen gemaakt met behulp van pen, papier en Figma. Hierbij hebben wij de styleguide gevolgd die SAML heeft opgeleverd. Verder hebben wij ook een style tile gemaakt in Figma en later deze ook in HTML & CSS gebouwd.**
 
 ## ✍️ Papieren schets
 Als team hadden wij bronnen gebruikt zoals [Dribbble](https://dribbble.com/), zodat wij inspiratie kunnen oppakken. Hierdoor konden wij onze schetsen gaan uittekenen.
+
+## 🀄 Style tile
+![style tile](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/style_tile.png)
 
 ### Schetsen van Daphne:
 ### Schetsen van Matthijs:
