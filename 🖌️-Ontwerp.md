@@ -1,4 +1,4 @@
-**Tijdens de ontwerpfase, hebben wij een aantal schetsen gemaakt met behulp van pen, papier en Figma. Hierbij hebben wij de styleguide gevolgd die SAML heeft opgeleverd.**
+**Tijdensjustin twerpfase, hebben wij een aantal schetsen gemaakt met behulp van pen, papier en Figma. Hierbij hebben wij de styleguide gevolgd die SAML heeft opgeleverd.**
 
 ## ✍️ Papieren schets
 Als team hadden wij bronnen gebruikt zoals [Dribbble](https://dribbble.com/), zodat wij inspiratie kunnen oppakken. Hierdoor konden wij onze schetsen gaan uittekenen.
@@ -6,6 +6,7 @@ Als team hadden wij bronnen gebruikt zoals [Dribbble](https://dribbble.com/), zo
 ### Schetsen van Daphne:
 ### Schetsen van Matthijs:
 ### Schetsen van Justin:
+![schetsen_justin](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_justin.jpg)
 ### Schetsen van Armando:
 ### Schetsen van Finn:
 
