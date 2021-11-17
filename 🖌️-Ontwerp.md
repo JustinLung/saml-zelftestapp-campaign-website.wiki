@@ -41,4 +41,10 @@ Tijdens de ontwerpfase, hebben wij ook wat feedback ontvangen voor ons design. H
 **Mockups:**
 - Het lijkt nu een soort van reclame page die mensen iets probeert te verkopen. Misschien proberen te kijken of we er een pagina van kunnen maken die de applicatie samenvat? Wat de app precies doet als center van de content. 
 
+**Headings:**
+- Heading titles consistent aan de linkerkant ipv sommige headings in het midden.
+
+**Mobile:**
+- Foto's op mobile vergroten en uitlijnen to fit the screen zoals de tekst erboven.
+
 De feedback hebben wij verwerkt in onze nieuwe itteratie.
