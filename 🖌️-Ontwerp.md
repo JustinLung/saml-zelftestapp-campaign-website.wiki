@@ -6,6 +6,7 @@ Als team hadden wij bronnen gebruikt zoals [Dribbble](https://dribbble.com/), zo
 ### Schetsen van Daphne:
 ### Schetsen van Matthijs:
 ### Schetsen van Justin:
+Justin heeft 2 schetsen gemaakt voor de campagne website. Dit bestaat uit een mobile en een desktop versie.
 ![schetsen_justin](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_justin.jpg)
 ### Schetsen van Armando:
 ### Schetsen van Finn:
