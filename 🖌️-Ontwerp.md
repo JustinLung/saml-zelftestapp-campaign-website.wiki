@@ -4,6 +4,7 @@
 Als team hadden wij bronnen gebruikt zoals [Dribbble](https://dribbble.com/), zodat wij inspiratie kunnen oppakken. Hierdoor konden wij onze schetsen gaan uittekenen.
 
 ## 🀄 Style tile
+Aangezien het erg belangrijk is om een style tile te maken, hebben wij deze style tile gemaakt in Figma. Hierbij zijn de buttons, de layout en het kleurenpalet te zien. 
 ![style tile](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/style_tile.png)
 
 ### Schetsen van Daphne:
