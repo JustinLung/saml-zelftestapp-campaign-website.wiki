@@ -12,9 +12,9 @@ Als team hadden wij bronnen gebruikt zoals [Dribbble](https://dribbble.com/), zo
 Justin heeft 2 schetsen gemaakt voor de campagne website. Dit bestaat uit een mobile en een desktop versie.
 ![schetsen_justin](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_justin.jpg)
 ### Schetsen van Armando:
-![https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_armando.png?raw=true](schetsen_armando)
+![schetsen_armando](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_armando.png?raw=true)
 ### Schetsen van Finn:
-![https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_finn.jpg?raw=true](schetsen_finn)
+![schetsen_finn](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_finn.jpg?raw=true)
 
 ## 🀄 Style tile
 Aangezien het erg belangrijk is om een style tile te maken, hebben wij deze style tile gemaakt in Figma. Hierbij zijn de buttons, de layout en het kleurenpalet te zien. 
