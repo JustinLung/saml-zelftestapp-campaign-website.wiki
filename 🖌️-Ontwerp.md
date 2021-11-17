@@ -47,4 +47,7 @@ Tijdens de ontwerpfase, hebben wij ook wat feedback ontvangen voor ons design. H
 **Mobile:**
 - Foto's op mobile vergroten en uitlijnen to fit the screen zoals de tekst erboven.
 
+**Contact:**
+- Overbodig in dit geval
+
 De feedback hebben wij verwerkt in onze nieuwe itteratie.
