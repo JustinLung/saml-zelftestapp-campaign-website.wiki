@@ -15,6 +15,9 @@
 ## Code Conventions
 Als team hebben we een paar code conventions opgesteld. Hieronder is een lijst van convententies die we hebben opgesteld.
 
+Algemeen: 
+- Concrete comments schrijven
+
 HTML:
 - 2 space spacing in
 - Altijd dubbel quotes gebruiken inplaats van single quotes
