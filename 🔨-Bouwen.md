@@ -12,4 +12,19 @@
 
 ### 🔥 Armando Taken:
 
+## Code Conventions
+Als team hebben we een paar code conventions opgesteld. Hieronder is een lijst van convententies die we hebben opgesteld.
+HTML:
+- 2 space spacing in
+- Altijd dubbel quotes gebruiken inplaats van single quotes
+- HTML taal in de specifieke taal.
+- Character encoding
+- IE compatibility mode
+
+CSS:
+- Decloration Order in CSS.
+- Classnames bevatten lowercases en gebruiken dashes.
+- Gebruik betekenisvolle namen.
+- Geen imports gebruiken.
+
 Verder waren er natuurlijk feedback en optimalisatie problemen. Deze zijn te zien in [Github Issues](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues).
