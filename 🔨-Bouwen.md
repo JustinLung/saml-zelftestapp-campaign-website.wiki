@@ -12,20 +12,20 @@
 
 ### 🔥 Armando Taken:
 
-## Code Conventions
+## 💻 Code Conventions
 Als team hebben we een paar code conventions opgesteld. Hieronder is een lijst van convententies die we hebben opgesteld.
 
-Algemeen: 
+### 😀 Algemeen: 
 - Concrete comments schrijven
 
-HTML:
+### 💀 HTML:
 - 2 space spacing in
 - Altijd dubbel quotes gebruiken inplaats van single quotes
 - HTML taal in de specifieke taal.
 - Character encoding
 - IE compatibility mode
 
-CSS:
+### 🦋 CSS:
 - Decloration Order in CSS.
 - Classnames bevatten lowercases en gebruiken dashes.
 - Gebruik betekenisvolle namen.
