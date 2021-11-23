@@ -8,6 +8,8 @@
 * [🦵 Footer](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/1)
 * [🦸 Hero Section](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/4)
 * [🈂️ Service Section](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/7)
+***
+
 
 ### 🦅 Daphne Taken:
 
