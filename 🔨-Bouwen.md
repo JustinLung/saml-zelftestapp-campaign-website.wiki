@@ -3,6 +3,7 @@
 ## ✔️ Taakverdeling
 
 ### 🐟 Finn Taken:
+* [🗺️ About Section](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/5)
 
 ### 🐲 Justin Taken:
 * [🦵 Footer](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/1)
@@ -10,10 +11,13 @@
 * [~🈂️ Service Section~](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/7)
 
 ### 🦅 Daphne Taken:
+* [💯 Benodigheden Section](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/14)
 
 ### 🏋️‍♂️ Matthijs Taken:
+* [🧭 Navigation](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/2)
 
 ### 🔥 Armando Taken:
+* [📱 Functies Section](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/13)
 
 ## 💻 Code Conventions
 Als team hebben we een paar code conventions opgesteld. Hieronder is een lijst van convententies die we hebben opgesteld.
