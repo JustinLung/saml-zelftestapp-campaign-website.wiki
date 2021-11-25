@@ -30,7 +30,6 @@ Als team hebben we een paar code conventions opgesteld. Hieronder is een lijst v
 - Altijd dubbel quotes gebruiken inplaats van single quotes
 - HTML taal in de specifieke taal.
 - Character encoding
-- IE compatibility mode
 
 ### 🦋 CSS:
 - Decloration Order in CSS.
