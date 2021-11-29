@@ -10,4 +10,19 @@ De animaties van buttons op een mobiele scherm werken niet zoals op een desktop 
 <img src="https://user-images.githubusercontent.com/69635977/143866295-bc23bd34-e2de-4532-9eeb-06139a864b80.png" width="600">
 
 ## 🏖️ Lighthouse
-Bij het testen van Lighthouse, zijn we erachter gekomen dat de website een goeie 
+Desktop:
+![Lighthouse Score Desktop](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/lighthouse_desktop.png)
+
+Bij het testen van Lighthouse, zijn we erachter gekomen dat de website een goeie accessibility heeft. Helaas heeft de website nog geen goeie performance. Dit kan verbeterd worden door het volgende: 
+
+- De otf fonts te veranderen naar een font dat alle browsers beschikt.
+- Images een width en een height bevatten
+
+Verder waren er wat problemen met de hosting van Github, waardoor de website een minder goeie performance heeft.
+
+Mobile: 
+![Lighthouse Score Mobile](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/lighthouse_mobile.png?raw=true)
+
+De website hebben wij ook op mobiele apparaten getest via Lighthouse. Hierbij is ook te zien dat de performance aan de middelmatige kant staat. Dit hebben wij meegenomen tijdens de testfase en hebben wij dit geprobeerd te fixen.
+
+
