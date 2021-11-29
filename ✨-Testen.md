@@ -5,7 +5,7 @@
 ## 🌐 Browsers
 Tijdens het browser testen zijn we een aantal dingen tegen gekomen:
 
-De animaties van buttons op een mobiele scherm werken niet zoals op een desktop scherm. De animatie is dat wanneer je op een button klikt wordt de button groter en wanneer je er met de muis vanaf gaat is de button weer in zijn originele grootte. Op een mobiel wordt de button wel groter wanneer je erop klikt, maar gaat de button niet naar de originele grootte wanneer je van de button af klikt. Dit had ik getest in de Safari browser op de iphone 6.
+De animaties van buttons op een mobiele scherm werken niet zoals op een desktop scherm. De animatie is dat wanneer je op een button klikt wordt de button groter en wanneer je er met de muis vanaf gaat is de button weer in zijn originele grootte. Op een mobiel wordt de button wel groter wanneer je erop klikt, maar gaat de button niet naar de originele grootte wanneer je van de button af klikt. Dit was getest in de Safari browser op de iphone 6.
 
 <img src="https://user-images.githubusercontent.com/69635977/143866201-5ab5fe37-742e-444c-932e-1a86d73d4a08.png" width="500">
 
