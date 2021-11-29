@@ -5,3 +5,4 @@
 ## 🌐 Browsers
 
 ## 🏖️ Lighthouse
+Bij het testen van Lighthouse, zijn we erachter gekomen dat de website een goeie 
