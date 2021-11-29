@@ -24,7 +24,7 @@ Bij het testen van Lighthouse, zijn we erachter gekomen dat de website een goeie
 Verder waren er wat problemen met de hosting van Github, waardoor de website een minder goeie performance heeft.
 
 ### 📱 Mobile: 
-**Score na verbeteringen**
+**Score voor verbeteringen**
 ![Lighthouse Score Mobile](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/lighthouse_mobile.png?raw=true)
 
 De website hebben wij ook op mobiele apparaten getest via Lighthouse. Hierbij is ook te zien dat de performance aan de middelmatige kant staat. Dit hebben wij meegenomen tijdens de testfase en hebben wij dit geprobeerd te fixen.
