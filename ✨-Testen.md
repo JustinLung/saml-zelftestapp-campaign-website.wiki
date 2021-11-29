@@ -3,6 +3,8 @@
 ## 📝 A11Y Project
 
 ## 🌐 Browsers
+Tijdens het browser testen zijn we een aantal dingen tegen gekomen:
+
 De animaties van buttons op een mobiele scherm werken niet zoals op een desktop scherm. De animatie is dat wanneer je op een button klikt wordt de button groter en wanneer je er met de muis vanaf gaat is de button weer in zijn originele grootte. Op een mobiel wordt de button wel groter wanneer je erop klikt, maar gaat de button niet naar de originele grootte wanneer je van de button af klikt.
 
 <img src="https://user-images.githubusercontent.com/69635977/143866201-5ab5fe37-742e-444c-932e-1a86d73d4a08.png" width="500">
@@ -10,7 +12,7 @@ De animaties van buttons op een mobiele scherm werken niet zoals op een desktop 
 <img src="https://user-images.githubusercontent.com/69635977/143866295-bc23bd34-e2de-4532-9eeb-06139a864b80.png" width="600">
 
 ## 🏖️ Lighthouse
-Desktop:
+### 🖥️ Desktop:
 ![Lighthouse Score Desktop](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/lighthouse_desktop.png)
 
 Bij het testen van Lighthouse, zijn we erachter gekomen dat de website een goeie accessibility heeft. Helaas heeft de website nog geen goeie performance. Dit kan verbeterd worden door het volgende: 
@@ -20,7 +22,7 @@ Bij het testen van Lighthouse, zijn we erachter gekomen dat de website een goeie
 
 Verder waren er wat problemen met de hosting van Github, waardoor de website een minder goeie performance heeft.
 
-Mobile: 
+### 📱 Mobile: 
 ![Lighthouse Score Mobile](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/lighthouse_mobile.png?raw=true)
 
 De website hebben wij ook op mobiele apparaten getest via Lighthouse. Hierbij is ook te zien dat de performance aan de middelmatige kant staat. Dit hebben wij meegenomen tijdens de testfase en hebben wij dit geprobeerd te fixen.
