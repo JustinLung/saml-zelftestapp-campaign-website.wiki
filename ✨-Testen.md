@@ -16,7 +16,7 @@ De animaties van buttons op een mobiele scherm werken niet zoals op een desktop 
 **Score voor verbetering**
 ![Lighthouse Score Desktop](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/lighthouse_desktop.png)
 
-###Accessibility en performance
+### Accessibility en performance
 Bij het testen van Lighthouse, zijn we erachter gekomen dat de website een goeie accessibility heeft. Helaas heeft de website nog geen goeie performance. Dit kan verbeterd worden door het volgende: 
 
 - De otf fonts te veranderen naar een font dat alle browsers beschikt.
@@ -24,7 +24,7 @@ Bij het testen van Lighthouse, zijn we erachter gekomen dat de website een goeie
 
 Verder waren er wat problemen met de hosting van Github, waardoor de website een minder goeie performance heeft.
 
-###SEO
+### SEO
 Het enigste wat ontbreekt voor de SEO is dat het html document heeft nog geen meta description heeft. Metabeschrijvingen kunnen worden opgenomen in zoekresultaten om de pagina-inhoud goed samen te vatten.
 
 ### 📱 Mobile: 
