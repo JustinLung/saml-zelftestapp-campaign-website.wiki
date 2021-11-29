@@ -1,4 +1,4 @@
-**Tijdens het testen, hebben wij bepaalde doelen opgesteld. Denk hierbij aan dat de website responsive goed werkt. De website moet op verschillende browsers goed werken. Hierbij hebben wij de [The A11Y Checklist](https://www.a11yproject.com/checklist/) erbij gepakt.**
+**Tijdens het testen, hebben wij bepaalde doelen opgesteld. Denk hierbij aan dat de website responsive goed werkt. De website moet op verschillende browsers goed werken. Hierbij hebben wij de [The A11Y Checklist](https://www.a11yproject.com/checklist/) erbij gepakt en een aantal browsers die tegenwoordig vaak gebruikt worden. Denk hierbij aan Safari, Google Chrome, FireFox etc.**
 
 ## 📝 A11Y Project
 
