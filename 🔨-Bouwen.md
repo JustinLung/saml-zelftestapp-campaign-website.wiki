@@ -4,6 +4,7 @@
 
 ### 🐟 Finn Taken:
 * [🗺️ About Section](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/5)
+* [🔝 Scroll To Top Button](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/8)
 
 ### 🐲 Justin Taken:
 * [🦵 Footer](https://github.com/JustinLung/saml-zelftestapp-campaign-website/issues/1)
