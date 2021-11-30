@@ -285,7 +285,7 @@ Verder waren er wat problemen met de hosting van Github, waardoor de website een
 
 ### Best Practices
 
-Bij Best practices kan het volgende verbeterd worden:
+Bij Best Practices kan het volgende verbeterd worden:
 - Afbeeldingen hebben onjuiste beeldverhouding. De afmetingen van de afbeelding moeten overeenkomen met de natuurlijke beeldverhouding.
 - Browserfouten zijn vastgelegd in de console. De paden naar de fonts geven een foutmelding.
 - Website maakt geen gebruik van HTTPS. Alle sites moeten worden beschermd met HTTPS, zelfs sites die geen gevoelige gegevens verwerken. Dit omvat het vermijden van gemengde inhoud, waarbij sommige bronnen via HTTP worden geladen, ondanks dat het eerste verzoek via HTTPS wordt verzonden. HTTPS voorkomt dat indringers knoeien met of passief luisteren naar de communicatie tussen uw app en uw gebruikers, en is een vereiste voor HTTP/2 en veel nieuwe webplatform-API's.
