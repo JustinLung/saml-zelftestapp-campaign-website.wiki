@@ -83,7 +83,7 @@ Deze website voldoet bijna aan de gehele checklist op een paar punten na. Algehe
 ### Content
 
 - Use plain language and avoid figures of speech, idioms, and complicated metaphors. 
-Het taalgebruik is duidelijk en is eenvoudig te lezen.
+Het taalgebruik is duidelijk en is eenvoudig te lezen. Behalve de lorum ipsum, maar dat ligt bij de werkgever (Salm).
 - Make sure that `button`, `a`, and `label` element content is unique and descriptive.
 De inhoud van de button, a en label elementen zijn uniek en bevatten beschrijvende text.
 - Use left-aligned text for left-to-right (LTR) languages, and right-aligned text for right-to-left (RTL) languages. 
@@ -92,21 +92,13 @@ Op de website is alleen geschikt voor left-to-right talen. Op de website kun je 
 ### Global code
 
 - Validate your HTML.
-Een document mag niet zowel een meta-element met een
-http-equiv-attribuut waarvan de waarde content-type is, als een
-meta-element met een charset-attribuut bevatten.
+Het html Document bevat een verdwaalde eindtag  van een img tag.
 
-`<meta charset="utf-8">`
+**Error**: Stray end tag `img`.
 
-Een meta-element met een http-equiv-attribuut waarvan de 
-waarde X-UA-Compatible is, moet een content-attribuut hebben met de 
-waarde IE=edge.
+From line 180, column 68; to line 180, column 73
 
-`<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">`
-
-Attribuuttype is op dit moment niet toegestaan bij element selectie.
-
-`<select id="pagination-selector" type="select" name="pageNumber">`
+`="button">**</img>**</a>↩`
 
 - Provide a unique title for each page or view. 
 n.v.t.
@@ -120,38 +112,36 @@ n.v.t.
 - Make sure there is a visible focus style for interactive elements that are navigated to via keyboard input. 
 De interface en inhoud kan worden genavigeerd doormiddel van het toetsenbord.
 - Check to see that keyboard focus order matches the visual layout. 
-Er is een zichtbare focusstijl voor de geselecteerde elementen via toetsenbordinvoer.
+Er is een zichtbare focusstijl voor de geselecteerde elementen, maar deze is soms nog een beetje onduidelijk.
 - Remove invisible focusable elements. 
-De focusvolgorde van het toetsenbord komt overeen met de visuele lay-out.
+De focus volgorde van het toetsenbord komt overeen met de visuele lay-out.
 
 ### Images
 
 - Make sure that all `img` elements have an `alt` attribute. 
-Bij bijna alle img-elementen van agenda pagina ontbreken de alt-attributen. Alleen het logo van OBA bevat een alt-attribuut.
+Alle img-elementen bevatten een alt text met een beschrijving van de afbeelding.
 
-`<img src="/content/dam/logo/oba-logo.png" alt="Openbare Bibliotheek Amsterdam">`
+`<img src="assets/hero-image.png" alt="COVID-19 Self-Test Kit">`
 
 ### Headings
 
 - Use only one `h1` element per page or view. 
-Er is geen h1.
+De pagina bevat één h1 element.
 - Use heading elements to introduce content. 
 De headings beschrijven goed de content van de pagina.
 - Heading elements should be written in a logical sequence. 
-Er is verder een logische opbouw omdat de geneste headings een waarde hebben van h3.
-- De h2 elementen hebben niet de zelfde `font-size`. (had handig geweest als de grootste text een h1 zou zijn)
+Er is verder een logische opbouw omdat de geneste headings een waarde hebben van h2.
 
 ### Lists
 
 - Use list elements (`ol`, `ul`, and `dl` elements) for list content.
-De nav, filter-nav, agenda & footer-nav bevatten allemaal een unordered list.
-- De pagina-nav bestaat uit een ordered list.
+De nav  & footer-nav bevatten een unordered list.
 - Alle lists zijn correct genest.
 
 ### Controls
 
 - Use the `a` element for links. 
-Alle links bestaan uit he `a` element.
+Alle links bestaan uit een `a` element.
 - Ensure that links are recognizable as links.
 Links zijn herkenvaar als links.
 - Ensure that controls have `:focus` states. 
@@ -210,20 +200,20 @@ n.v.t.
 - Check your content in specialized browsing modes.
 In zowel high contrast mode als inverted color mode ziet de site er nog steeds goed uit en is de content te lezen.
 - Increase text size to 200%.
-Niks overlapt en alles is nog leesbaar
+Alles is leesbaar en ziet er uit als je de website opent op je mobile telefoon.
 - Double-check that good proximity between content is maintained.
-Alle content is nog steeds makkelijk te ontdekken
+Alle content is nog steeds makkelijk te ontdekken.
 - Make sure color isn't the only way information is conveyed.
-Ja alles is nog steeds te vinden in grayscale
+Ja alles is nog steeds te vinden in gray-scale.
 - Make sure instructions are not visual or audio-only.
-De namen van de secties en elementen zijn descriptieve en duidelijk genoeg
+De namen van de secties en elementen zijn descriptieve en duidelijk genoeg.
 - Use a simple, straightforward, and consistent layout.
 Redelijk simpele generieke layout, consistent wel erg complex en groot.
 
 ### Animation
 
 - Ensure animations are subtle and do not flash too much.
-n.v.t.
+De animaties zijn subtiel en flitsen niet te veel.
 - Provide a mechanism to pause background video.
 n.v.t.
 - Make sure all animation obeys the prefers-reduced-motion media query.
@@ -232,30 +222,28 @@ n.v.t.
 ### Color contrast
 
 - Check the contrast for all normal-sized text.
-Het is zwart op wit en er is genoeg contrast
+Het is zwart op wit en er is genoeg contrast.
 - Check the contrast for all large-sized text.
-Het is zwart op wit en er is genoeg contrast
+Het is zwart op wit en er is genoeg contrast.
 - Check the contrast for all icons.
-Het is rood op wit en er is genoeg contrast
+Het is donker blauw & ligt blauw op wit en er is genoeg contrast.
 - Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.).
-Het is allemaal een tint van grijs en er is gezorgd voor genoeg contrast
+Het is allemaal een tint van grijs en er is gezorgd voor genoeg contrast.
 - Check text that overlaps images or video.
-Er is geen text dat images of videos overlapt
+Er is geen text dat images of videos overlapt.
 - Check custom ::selection colors.
-Is een tint van grijs en is genoeg contrast
+Is een tint van grijs en is genoeg contrast.
 
 ### Mobile and touch
 
 - Check that the site can be rotated to any rotation.
-The site allows both orientations on mobile
+De site staat beide oriëntaties op mobiel toe.
 - Remove horizontal scrolling.
-The site has no horizontal scrolling
+De site heeft geen horizontaal scrollen
 - Ensure that button and link icons can be activated with ease.
-De buttons van de sites en links zijn groot genoeg en toegankelijk
+De buttons van de sites en links zijn groot genoeg en toegankelijk.
 - Ensure sufficient space between interactive items in order to provide a scroll area.
 n.v.t.
-[user-scalable="no"] is used in the element or the [maximum-scale] attribute is less than 5.
-Users kunnen niet echt zoomen op de mobiel. Uit de lighthouse check gebleken
 
 ## Referenties
 
@@ -268,8 +256,6 @@ Referenties welke gebruikt zijn bij de webtoegankelijkheid-test. Deze referentie
 - [Tools lijst voor semi-geautomatiseerde beoordeling van webtoegankelijkheid](https://www.w3.org/WAI/ER/tools/)
 - [Informatie over het gebruik van gecombineerde expertise voor het evalueren van webtoegankelijkheid](https://www.w3.org/WAI/eval/reviewteams)
 - [A11Y Project Checklist](https://www.a11yproject.com/checklist/)
-
-{Vul aan waar nodig, haal weg wat niet relevant is}
 
 ## 🌐 Browsers
 Tijdens het browser testen zijn we een aantal dingen tegen gekomen:
