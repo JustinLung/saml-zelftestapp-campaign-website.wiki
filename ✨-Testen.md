@@ -278,7 +278,7 @@ De animaties van buttons op een mobiele scherm werken niet zoals op een desktop 
 
 <img src="https://user-images.githubusercontent.com/69635977/143866201-5ab5fe37-742e-444c-932e-1a86d73d4a08.png" alt="Knop van talen die groot blijft op mobiele scherm" width="500">
 
-<img src="https://user-images.githubusercontent.com/69635977/143866295-bc23bd34-e2de-4532-9eeb-06139a864b80.png" alt="Knop van bekijk de app die groot blijft op mobiele scherm" width="600">
+<img src="https://user-images.githubusercontent.com/69635977/144040585-55c08e44-3563-4b5b-bfc2-3b5fc0bea0f5.png" width="600">
 
 ## 🏖️ Lighthouse
 ### 🖥️ Desktop:
