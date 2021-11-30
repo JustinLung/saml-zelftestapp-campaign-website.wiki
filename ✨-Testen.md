@@ -274,7 +274,8 @@ Referenties welke gebruikt zijn bij de webtoegankelijkheid-test. Deze referentie
 ## 🌐 Browsers
 Tijdens het browser testen zijn we een aantal dingen tegen gekomen:
 
-De menu werkt niet wanneer je bij de use-section bent.
+De menu werkt niet wanneer je bij de use-section bent. Dit gebeurt alleen op desktop schermen en browsers. Dus dit is niet een probleem op mobiele schermen.
+
 ![Menu die transparant is en niet werkt bij de use-section](https://user-images.githubusercontent.com/69635977/144040812-a5d79c77-a0fd-42e0-b3cf-0ac1f299c498.png)
 
 De animaties van buttons op een mobiele scherm werken niet zoals op een desktop scherm. De animatie is dat wanneer je op een button klikt wordt de button groter en wanneer je er met de muis vanaf gaat is de button weer in zijn originele grootte. Op een mobiel wordt de button wel groter wanneer je erop klikt, maar gaat de button niet naar de originele grootte wanneer je van de button af klikt. Dit was getest in de Safari browser op de iphone 6. Op Google Chrome op de iphone 6 doet hij het wel. Dan gaat de animatie wel weg als je nog een keer op het scherm drukt.
