@@ -20,7 +20,7 @@ De animaties van buttons op een mobiele scherm werken niet zoals op een desktop 
 Bij het testen van Lighthouse, zijn we erachter gekomen dat de website een goeie accessibility heeft. Helaas heeft de website nog geen goeie performance. Dit kan verbeterd worden door het volgende: 
 
 - De otf fonts te veranderen naar een font dat alle browsers beschikt.
-- Images een width en een height bevatten
+- Images een width en een height bevatten.
 
 Verder waren er wat problemen met de hosting van Github, waardoor de website een minder goeie performance heeft.
 
