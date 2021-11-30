@@ -7,9 +7,9 @@ Tijdens het browser testen zijn we een aantal dingen tegen gekomen:
 
 De animaties van buttons op een mobiele scherm werken niet zoals op een desktop scherm. De animatie is dat wanneer je op een button klikt wordt de button groter en wanneer je er met de muis vanaf gaat is de button weer in zijn originele grootte. Op een mobiel wordt de button wel groter wanneer je erop klikt, maar gaat de button niet naar de originele grootte wanneer je van de button af klikt. Dit was getest in de Safari browser op de iphone 6. Op Google Chrome op de iphone 6 doet hij het wel. Dan gaat de animatie wel weg als je nog een keer op het scherm drukt.
 
-<img src="https://user-images.githubusercontent.com/69635977/143866201-5ab5fe37-742e-444c-932e-1a86d73d4a08.png" width="500">
+<img src="https://user-images.githubusercontent.com/69635977/143866201-5ab5fe37-742e-444c-932e-1a86d73d4a08.png" alt="Knop van talen die groot blijft op mobiele scherm" width="500">
 
-<img src="https://user-images.githubusercontent.com/69635977/143866295-bc23bd34-e2de-4532-9eeb-06139a864b80.png" width="600">
+<img src="https://user-images.githubusercontent.com/69635977/143866295-bc23bd34-e2de-4532-9eeb-06139a864b80.png" alt="Knop van meer over app die groot blijft op mobiele scherm" width="600">
 
 ## 🏖️ Lighthouse
 ### 🖥️ Desktop:
