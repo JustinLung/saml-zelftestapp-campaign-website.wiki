@@ -30,7 +30,7 @@ Aangezien het erg belangrijk is om een style tile te maken, hebben wij deze styl
 ![content-section figma](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/content-design.png)
 
 #### Nieuwe ontwerp
-![Desktop Nieuw Design - Daphne](https://user-images.githubusercontent.com/69635977/144302984-5b6ec75c-91b6-4823-9ec3-c0c9394b0a07.jpg)
+![Desktop Nieuw Design - Daphne](https://user-images.githubusercontent.com/69635977/144303255-63458c3a-454d-428c-99e0-3dc4884f1748.jpg)
 
 ### 🚩 Feedback
 Tijdens de ontwerpfase, hebben wij ook wat feedback ontvangen voor ons design. Hieronder is de lijst van feedback:
