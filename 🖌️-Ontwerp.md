@@ -26,7 +26,7 @@ Aangezien het erg belangrijk is om een style tile te maken, hebben wij deze styl
 Alle oude designs kan je op [Figma](https://www.figma.com/file/6wrb4IdPDUlgPQYVrVMTcO/ScanMyTest?node-id=340%3A133) zien.
 
 **Oudste ontwerp**\
-![Itteratie 2](https://user-images.githubusercontent.com/69635977/144307574-6bb9b31c-10c7-42e5-a7f2-eea25c707caa.jpg)
+![Itteratie 2](https://user-images.githubusercontent.com/69635977/144308152-e052518e-d145-4c34-b299-0cf0c06cc216.jpg)
 
 **Nieuwste ontwerp**\
 ![Desktop Nieuw Design - Daphne](https://user-images.githubusercontent.com/69635977/144303950-92dd3041-c945-4408-bc97-d9ca7e2bbd92.jpg)
