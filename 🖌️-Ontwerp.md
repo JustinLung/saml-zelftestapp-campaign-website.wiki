@@ -26,7 +26,8 @@ Aangezien het erg belangrijk is om een style tile te maken, hebben wij deze styl
 ![hero-section figma](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/hero-section.png)
 
 ### ⌨️ Content Design
-#### Oude ontwerp
+Alle oude designs kan je op [Figma](https://www.figma.com/file/6wrb4IdPDUlgPQYVrVMTcO/ScanMyTest?node-id=340%3A133) zien.
+#### Oudste ontwerp
 ![content-section figma](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/content-design.png)
 
 #### Nieuwe ontwerp
