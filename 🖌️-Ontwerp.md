@@ -30,7 +30,7 @@ Alle oude designs kan je op [Figma](https://www.figma.com/file/6wrb4IdPDUlgPQYVr
 #### Oudste ontwerp
 ![content-section figma](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/content-design.png)
 
-#### Nieuwe ontwerp
+#### Nieuwste ontwerp
 ![Desktop Nieuw Design - Daphne](https://user-images.githubusercontent.com/69635977/144303950-92dd3041-c945-4408-bc97-d9ca7e2bbd92.jpg)
 
 ### 🚩 Feedback
