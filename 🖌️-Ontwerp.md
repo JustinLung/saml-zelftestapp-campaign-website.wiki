@@ -27,10 +27,11 @@ Aangezien het erg belangrijk is om een style tile te maken, hebben wij deze styl
 
 ### ⌨️ Content Design
 Alle oude designs kan je op [Figma](https://www.figma.com/file/6wrb4IdPDUlgPQYVrVMTcO/ScanMyTest?node-id=340%3A133) zien.
-*Oudste ontwerp*
+
+**Oudste ontwerp**\
 ![content-section figma](https://raw.githubusercontent.com/JustinLung/saml-zelftestapp-campaign-website/main/docs/content-design.png)
 
-*Nieuwste ontwerp*
+**Nieuwste ontwerp**\
 ![Desktop Nieuw Design - Daphne](https://user-images.githubusercontent.com/69635977/144303950-92dd3041-c945-4408-bc97-d9ca7e2bbd92.jpg)
 
 ### 🚩 Feedback
