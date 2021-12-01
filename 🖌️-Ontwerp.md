@@ -23,7 +23,7 @@ Aangezien het erg belangrijk is om een style tile te maken, hebben wij deze styl
 ## 🩳 Living Style Guide
 
 ## 🎭 Figma Design
-Alle oude designs kan je op [Figma](https://www.figma.com/file/6wrb4IdPDUlgPQYVrVMTcO/ScanMyTest?node-id=340%3A133) zien.
+Alle oude designs kan je op onze [Figma](https://www.figma.com/file/6wrb4IdPDUlgPQYVrVMTcO/ScanMyTest?node-id=340%3A133) zien.
 
 ### Oudste ontwerp
 ![Itteratie 2](https://user-images.githubusercontent.com/69635977/144308687-1de7d659-ae8a-4791-aacb-1ab5eed2320a.jpg)
