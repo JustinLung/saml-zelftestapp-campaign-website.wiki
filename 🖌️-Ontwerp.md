@@ -8,6 +8,8 @@ Als team hadden wij bronnen gebruikt zoals [Dribbble](https://dribbble.com/), zo
 ![schets_daphne_2](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_daphne_2.png?raw=true)
 ![schets_daphne_3](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_daphne_3.png?raw=true)
 ### Schetsen van Matthijs:
+![schets_matthijs_1](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/sprint%204.2%5C.JPG)
+![schets_matthijs_2](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/sprint%204.JPG)
 ### Schetsen van Justin:
 Justin heeft 2 schetsen gemaakt voor de campagne website. Dit bestaat uit een mobile en een desktop versie.
 ![schetsen_justin](https://github.com/JustinLung/saml-zelftestapp-campaign-website/blob/main/docs/schetsen_justin.jpg)
